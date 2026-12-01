@@ -1,0 +1,12 @@
+{
+  "name": "world-numbers-server",
+  "version": "1.0.0",
+  "description": "OnlineSim webhook server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
